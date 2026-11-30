@@ -19,7 +19,7 @@
             "open_issues": 403,
             "owner": "facebookresearch",
             "repo": "audiocraft",
-            "stars": 23984,
+            "stars": 23989,
             "topics": []
           },
           "first_seen": "2026-08-28T06:13:14.119Z"
@@ -40,7 +40,7 @@
             "open_issues": 428,
             "owner": "magenta",
             "repo": "magenta",
-            "stars": 19778,
+            "stars": 19775,
             "topics": []
           },
           "first_seen": "2026-08-28T06:13:14.119Z"
@@ -61,7 +61,7 @@
             "open_issues": 115,
             "owner": "microsoft",
             "repo": "muzic",
-            "stars": 4957,
+            "stars": 4958,
             "topics": [
               "ai-music",
               "deep-learning",
@@ -299,7 +299,7 @@
             "id": 2636759,
             "language": "C++",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-28T21:08:10Z",
+            "last_commit": "2026-11-29T22:59:00Z",
             "open_issues": 262,
             "owner": "kmatheussen",
             "repo": "radium",
@@ -629,7 +629,7 @@
             "open_issues": 2,
             "owner": "bitwize-music-studio",
             "repo": "claude-ai-music-skills",
-            "stars": 721,
+            "stars": 723,
             "topics": [
               "ai-music",
               "ai-music-tools",
@@ -671,7 +671,7 @@
             "open_issues": 2,
             "owner": "bitwize-music-studio",
             "repo": "claude-ai-music-skills",
-            "stars": 721,
+            "stars": 723,
             "topics": [
               "ai-music",
               "ai-music-tools",
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:08:47.340Z",
+    "last_updated": "2026-11-30T03:37:04.652Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated compilation of AI-driven generative music resources and projects. Explore the blend of machine learning algorithms and musical creativity.",
@@ -714,7 +714,7 @@
       "open_issues": 45,
       "owner": "Curated-Awesome-Lists",
       "repo": "awesome-ai-music-generation",
-      "stars": 511,
+      "stars": 512,
       "topics": [
         "ai",
         "awesome",
