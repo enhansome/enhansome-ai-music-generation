@@ -19,7 +19,7 @@
             "open_issues": 403,
             "owner": "facebookresearch",
             "repo": "audiocraft",
-            "stars": 23989,
+            "stars": 23986,
             "topics": []
           },
           "first_seen": "2026-08-28T06:13:14.119Z"
@@ -61,7 +61,7 @@
             "open_issues": 115,
             "owner": "microsoft",
             "repo": "muzic",
-            "stars": 4958,
+            "stars": 4959,
             "topics": [
               "ai-music",
               "deep-learning",
@@ -84,7 +84,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2024-07-22T18:09:39Z",
-            "open_issues": 70,
+            "open_issues": 71,
             "owner": "riffusion",
             "repo": "riffusion-hobby",
             "stars": 3907,
@@ -115,7 +115,7 @@
             "open_issues": 70,
             "owner": "rsxdalv",
             "repo": "TTS-WebUI",
-            "stars": 3317,
+            "stars": 3320,
             "topics": [
               "ace-step",
               "ai",
@@ -299,7 +299,7 @@
             "id": 2636759,
             "language": "C++",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T22:59:00Z",
+            "last_commit": "2026-12-01T10:51:11Z",
             "open_issues": 262,
             "owner": "kmatheussen",
             "repo": "radium",
@@ -401,7 +401,7 @@
             "open_issues": 14,
             "owner": "marcoppasini",
             "repo": "musika",
-            "stars": 685,
+            "stars": 686,
             "topics": []
           },
           "first_seen": "2026-08-28T06:13:14.119Z"
@@ -523,7 +523,7 @@
             "open_issues": 0,
             "owner": "innermost47",
             "repo": "ai-dj",
-            "stars": 271,
+            "stars": 272,
             "topics": [
               "ableton-link-audio",
               "ai",
@@ -626,10 +626,10 @@
             "language": "Python",
             "license": "CC0-1.0",
             "last_commit": "2026-11-26T21:37:33Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "bitwize-music-studio",
             "repo": "claude-ai-music-skills",
-            "stars": 723,
+            "stars": 725,
             "topics": [
               "ai-music",
               "ai-music-tools",
@@ -668,10 +668,10 @@
             "language": "Python",
             "license": "CC0-1.0",
             "last_commit": "2026-11-26T21:37:33Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "bitwize-music-studio",
             "repo": "claude-ai-music-skills",
-            "stars": 723,
+            "stars": 725,
             "topics": [
               "ai-music",
               "ai-music-tools",
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:37:04.652Z",
+    "last_updated": "2026-12-01T11:03:49.330Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated compilation of AI-driven generative music resources and projects. Explore the blend of machine learning algorithms and musical creativity.",
